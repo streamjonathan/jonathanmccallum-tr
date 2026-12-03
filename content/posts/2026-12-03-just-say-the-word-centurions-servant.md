@@ -30,8 +30,8 @@ Matta 8:5-13 ve Luka 7:1-10'da oku.
 
 Okumaya devam et:
 
+- [Yüzbaşının hizmetkârı: Ben de yetki altındayım — Matthew 8:5-13](https://jonathanmccallum-tr.pages.dev/2026/11/24/the-centurions-servant/)
 - [Kenanlı kadın: Köpekler de kırıntılardan yer](https://jonathanmccallum-tr.pages.dev/2026/11/24/the-canaanite-woman/)
 - [Hizmetkâr Kral: Ayaklarını Yıkadı](https://jonathanmccallum-tr.pages.dev/2026/11/24/the-servant-king/)
 - [Affetmeyen hizmetkâr: Çok affedildi, az affediyor](https://jonathanmccallum-tr.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [Çatıdan indirilen felçli adam: Kalk, yatağını al](https://jonathanmccallum-tr.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [İyileşen cüzamlı: Kimsenin dokunmadığı adam](https://jonathanmccallum-tr.pages.dev/2026/11/24/the-leper-healed/)
